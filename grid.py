@@ -5,6 +5,7 @@ from typing import Tuple, List
 @dataclass
 class Cell:
     row: int
+    
     col: int
     is_wall: bool = False
     is_visited: bool = False
