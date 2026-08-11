@@ -289,6 +289,3 @@ For issues or questions:
 2. Review code comments in source files
 3. Open an issue on GitHub
 
----
-
-**Happy Pathfinding!** 🚀
